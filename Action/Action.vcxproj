@@ -76,7 +76,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)\common;$(ProjectDir)\actor;$(ProjectDir)\app;$(ProjectDir)\shader</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)\common;$(ProjectDir)\actor;$(ProjectDir)\app;$(ProjectDir)\shader;$(ProjectDir)\actor\obj;$(ProjectDir)\app\manager;$(ProjectDir)\common\buffer_heap;$(ProjectDir)\common\tex;$(ProjectDir)\common\tools</AdditionalIncludeDirectories>
       <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
@@ -92,7 +92,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)\common;$(ProjectDir)\actor;$(ProjectDir)\app;$(ProjectDir)\shader</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)\common;$(ProjectDir)\actor;$(ProjectDir)\app;$(ProjectDir)\shader;$(ProjectDir)\actor\obj;$(ProjectDir)\app\manager;$(ProjectDir)\common\buffer_heap;$(ProjectDir)\common\tex;$(ProjectDir)\common\tools</AdditionalIncludeDirectories>
       <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
@@ -106,7 +106,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)\common;$(ProjectDir)\actor;$(ProjectDir)\app;$(ProjectDir)\shader</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)\common;$(ProjectDir)\actor;$(ProjectDir)\app;$(ProjectDir)\shader;$(ProjectDir)\actor\obj;$(ProjectDir)\app\manager;$(ProjectDir)\common\buffer_heap;$(ProjectDir)\common\tex;$(ProjectDir)\common\tools</AdditionalIncludeDirectories>
       <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>
@@ -122,7 +122,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <ConformanceMode>true</ConformanceMode>
-      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)\common;$(ProjectDir)\actor;$(ProjectDir)\app;$(ProjectDir)\shader</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>$(ProjectDir);$(ProjectDir)\common;$(ProjectDir)\actor;$(ProjectDir)\app;$(ProjectDir)\shader;$(ProjectDir)\actor\obj;$(ProjectDir)\app\manager;$(ProjectDir)\common\buffer_heap;$(ProjectDir)\common\tex;$(ProjectDir)\common\tools</AdditionalIncludeDirectories>
       <LanguageStandard>stdcpp17</LanguageStandard>
     </ClCompile>
     <Link>

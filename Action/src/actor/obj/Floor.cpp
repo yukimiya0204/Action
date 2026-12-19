@@ -50,13 +50,21 @@ void Floor::Draw() {
 }
 
 void Floor::CreateVertexView() {
+
+	float width = 10000.0f;
+	float height = 10000.0f;
+	float halfW = width / 2.0f;
+	float halfH = height / 2.0f;
+	XMFLOAT3 initPos = { 0.0, 0.0, 0.0 };
+
+		
 	//頂点座標の設定 [床]
 	BaseVertex floorVertices[] = {
 		//前面
-		{{-1000.0f, 0.0f, 2000.0f}, {0.0f, 0.0f}},	// 左上
-		{{-1000.0f, 0.0f, -1000.0f}, {0.0f, 1.0f}},	// 左下
-		{{1000.0f, 0.0f, 2000.0f}, {1.0f, 0.0f}},	// 右上
-		{{1000.0f, 0.0f, -1000.0f}, {1.0f, 1.0f}},	// 右下
+		{{initPos.x - halfW, 0.0f, initPos.z + halfH}, {0.0f, 0.0f}},	// 左上
+		{{initPos.x - halfW, 0.0f, initPos.z - halfH}, {0.0f, 1.0f}},	// 左下
+		{{10000.0f, 0.0f, initPos.z + halfH}, {1.0f, 0.0f}},	// 右上
+		{{10000.0f, 0.0f, initPos.z - halfH}, {1.0f, 1.0f}},	// 右下
 	};
 
 	_vertexBuffer = std::make_unique<VertexBuffer>(sizeof(floorVertices), sizeof(BaseVertex), floorVertices);
